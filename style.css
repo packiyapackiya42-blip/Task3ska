@@ -1,0 +1,40 @@
+
+nav{
+    background-color: rgb(164, 201, 140);
+    padding: 20px;
+    border-color: black;
+    border-width: 5px;
+    border-style: solid;
+    
+}
+li,h1,ul{
+    display: inline;
+}
+ul{
+    margin-right: 7px;
+}
+li{
+color: rgb(9, 3, 10);
+cursor: pointer;
+
+
+}
+li:hover{
+    color: #ca1313;
+}
+home{
+    color: brown;
+}
+.hero {
+    width: 100%;
+    height: 100vh;
+    background-image: url('scholarship-for-engineering-students.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+
+
+
